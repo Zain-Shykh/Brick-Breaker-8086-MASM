@@ -1,0 +1,9 @@
+# Ignore build results
+*.obj
+*.exe
+!MASM.EXE
+!LINK.EXE
+!DEBUG.EXE
+
+# Ignore session files
+*.sts
